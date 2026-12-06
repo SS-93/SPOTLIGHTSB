@@ -93,7 +93,11 @@ aidev stop
 
 ## Reference docs
 
-- Mission + tasks: `AGENT_BRIEF.md` (this folder)
+- Mission + tasks (Phase 1/2): `Z.md` (this folder — CLAUDE.md previously called
+  this `AGENT_BRIEF.md`; the file is `Z.md`)
+- **Phase 3 (CMS & media portal): `AGENT_BRIEF.CMS.md` (this folder)** — auth,
+  roles, content schema, storage, RLS. Start here for current work.
+- Phase 3 product context: `../../DNVRSPOTLGHT/app/docs/PLAN.CMS-and-Media-Portal.md`
 - Backend spec: `../app/docs/planning-bundle/backend_structure_document.md`
 - Security: `../app/docs/planning-bundle/security_guideline_document.md`
 - Vision: `../app/docs/PRD.Denver-Spotlight.v2.md`
